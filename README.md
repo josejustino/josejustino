@@ -1,6 +1,6 @@
 # Hi there, I'm José 👋
 
-Sênior Front-end Engineer | **React.js** | **Next.js** | **TypeScript**.
+Sênior Front-End Engineer | **React.js** | **Next.js** | **TypeScript**.
 
 ## 📫 Let's Connect
 
