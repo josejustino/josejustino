@@ -1,6 +1,6 @@
 # Hi there, I'm José 👋
 
-Sofware Developer experienced in both frontend and backend development, mainly focused on **React.js**, **Next.js**, and **Typescript**.
+Sênior Front-end Engineer | **React.js** | **Next.js** | **TypeScript**.
 
 ## 📫 Let's Connect
 
@@ -39,7 +39,7 @@ Sofware Developer experienced in both frontend and backend development, mainly f
 
 ## 🚀 Projects [In Progress]
 
-Here are some projectecs I am currently working on:
+Here are some projects I am currently working on:
 
 - **Clone TabNews**: Implementation of the TabNews platform based on curso.dev: [CloneTabnews](https://github.com/josejustino/clone-tabnews).
 - **Clone TabNews IA**: Implementation of the TabNews platform based on curso.dev using AI agents: [CloneTabnewsIA](https://github.com/josejustino/clone-tabnews-ia).
